@@ -1,0 +1,33 @@
+:root{--creme:#f8f6ec;--coral:#e9694c;--azul:#5f7fc0;--tinta:#34426e;color-scheme:light}
+*{box-sizing:border-box;margin:0;padding:0}
+[hidden]{display:none!important}
+html{scroll-behavior:smooth}
+body{background:#dfe4f3;color:var(--tinta);font:18px/1.4 "Pixelify Sans",system-ui,sans-serif}
+.convite{max-width:480px;margin:auto;background:var(--creme);min-height:100vh;overflow:hidden;text-align:center}
+header{position:relative;padding-top:40px}
+.globo{position:absolute;top:0;right:0;width:30%}
+h1{font-size:6rem;line-height:1;padding:100px 0 8px}
+h1,h2{font-family:"Rubik Dirt",Impact,sans-serif;font-weight:400;color:var(--azul)}
+h2{font-size:2.1rem}
+.data{font:400 2.3rem/1.15 Kalam,cursive;color:var(--coral);margin:8px 0 24px}
+nav{display:flex;justify-content:space-around;padding:0 16px 32px}
+nav a{color:var(--azul);text-decoration:none}
+nav a+a{color:var(--coral)}
+.pino,.check{display:grid;place-items:center;width:56px;height:56px;margin:0 auto 10px}
+.pino{width:44px;height:44px;border:14px solid var(--coral);border-radius:50% 50% 0;transform:rotate(45deg);margin-bottom:20px}
+.check{border-radius:50%;background:#dcdcf0;color:var(--tinta);font:700 2rem system-ui}
+#rsvp{margin:0 18px;padding:26px 20px;background:#fff;border:3px solid var(--azul);border-radius:28px 22px 30px 20px;box-shadow:6px 7px 0 var(--coral);text-align:left;scroll-margin-top:16px}
+#rsvp h2{text-align:center;margin-bottom:12px}
+label,legend{display:block;margin:16px 0 6px;font-weight:600}
+fieldset{border:0}
+input:not([type=radio]),select,textarea{width:100%;padding:12px;font:inherit;color:inherit;background:var(--creme);border:2px solid var(--azul);border-radius:14px}
+.opcao{display:flex;gap:10px;align-items:center;margin:8px 0;padding:12px;border:2px dashed var(--azul);border-radius:14px;font-weight:400}
+.opcao:has(:checked){border:2px solid var(--coral);background:#fdebe6}
+input[type=radio]{width:20px;height:20px;accent-color:var(--coral)}
+:focus-visible{outline:3px solid var(--coral);outline-offset:2px}
+#erro{color:#b3341a;margin:12px 0}
+button{width:100%;padding:15px;border:0;border-radius:40px;background:var(--coral);color:#fff;font:600 1.3rem "Pixelify Sans",sans-serif;cursor:pointer}
+button:disabled{opacity:.6;cursor:wait}
+#sucesso{text-align:center}
+#sucesso h2{margin:10px 0}
+.celular{display:block;width:52%;margin:20px 0 0 auto}
