@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Isa · 26 de dezembro · Confirme sua presença</title>
+<link href="https://fonts.googleapis.com/css2?family=Kalam:wght@400;700&family=Pixelify+Sans:wght@400;600&family=Rubik+Dirt&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main class="convite">
+  <header>
+    <img class="globo" src="img/globo.jpg" alt="">
+    <h1>ISA</h1>
+    <p class="data"><time datetime="2026-12-26T13:00">Te espero no dia 26 de Dezembro<br>Às 13H</time></p>
+    <nav>
+      <a href="https://www.google.com/maps/search/?api=1&query=LeL+Eventos" target="_blank" rel="noopener">LeL Eventos</a>
+    </nav>
+  </header>
+
+  <section id="rsvp">
+    <form id="form" novalidate>
+      <h2>Você vem?</h2>
+      <label for="nome">Nome completo</label>
+      <input id="nome" name="nome" autocomplete="name" maxlength="120">
+
+      <fieldset>
+        <legend>Confirmação de presença</legend>
+        <label class="opcao"><input type="radio" name="comparece" value="sim">Sim, vou comparecer</label>
+        <label class="opcao"><input type="radio" name="comparece" value="nao">Não poderei ir</label>
+      </fieldset>
+
+      <div id="campo-acompanhantes" hidden>
+        <label for="acompanhantes">Número de acompanhantes</label>
+        <select id="acompanhantes" name="acompanhantes"></select>
+      </div>
+
+      <label for="mensagem">Mensagem para a Isa (opcional)</label>
+      <textarea id="mensagem" name="mensagem" rows="3" maxlength="500"></textarea>
+
+      <p id="erro" role="alert"></p>
+      <button id="enviar">Enviar resposta</button>
+    </form>
+
+    <div id="sucesso" hidden tabindex="-1">
+      <b class="check">✓</b>
+      <h2 id="sucesso-titulo"></h2>
+      <p id="sucesso-texto"></p>
+    </div>
+  </section>
+  <img class="celular" src="img/celular.jpg" alt="Celular de flip mostrando o número 18">
+</main>
+<script src="script.js"></script>
+</body>
+</html>
